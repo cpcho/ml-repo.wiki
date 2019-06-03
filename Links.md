@@ -11,3 +11,6 @@ https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagem
 **2. Create Endpoint**
 * https://docs.aws.amazon.com/sagemaker/latest/dg/API_CreateEndpoint.html
 * https://docs.aws.amazon.com/sagemaker/latest/dg/API_CreateEndpointConfig.html
+
+**3. Image to ByteArray**
+* https://stackoverflow.com/questions/22351254/python-script-to-convert-image-into-byte-array
