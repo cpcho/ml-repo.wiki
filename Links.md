@@ -2,4 +2,5 @@
 * https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagemaker.html#SageMaker.Client.describe_training_job
 
 2. Create Endpoint
+* https://docs.aws.amazon.com/sagemaker/latest/dg/API_CreateEndpoint.html
 * https://docs.aws.amazon.com/sagemaker/latest/dg/API_CreateEndpointConfig.html
