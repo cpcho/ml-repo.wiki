@@ -16,3 +16,4 @@ https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/sagem
 
 **3. Image to ByteArray**
 * https://stackoverflow.com/questions/22351254/python-script-to-convert-image-into-byte-array
+* https://stackoverflow.com/questions/33101935/convert-pil-image-to-byte-array/33117447#33117447
